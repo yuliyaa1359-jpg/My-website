@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="container header">
+        <div class="header__box">
+      <a class="logo" href="img/">
+        <img src="./img/logo_1.svg" alt="UPDate logo">
+        UpDate
+      </a>  
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+            <li>
+                <a class="link" href="#" aria-label="Go to courses page">Courses</a>
+            </li>
+            <li>
+                <a class="link" href="#" aria-label="Go to teachers page">Teachers</a>
+            </li>
+            <li>
+                <a class="link" href="#" aria-label="Go to blog">Blog</a>
+            </li>
+        </ul>
+        </nav>
+        </div>
+        <div class="btn-box">
+        <a class="header__link" href="#" aria-label="Change language">En</a>
+        <a class="header__link" href="#" aria-label="Go to sign in page">Sign in</a>
+        <a class="header__btn" href="#" aria-label="Start trial free">Trial free</a>
+      </div>
+    </header>
+    <main>
+        <section class="offer container">
+            <div class="offer__holder">
+            <h1 class="offer__title">Explore thousands of hands-on creative classes</h1>
+         <p class="offer__description">Start learning for <a  href="#" aria-label="Start learning for free">free</a></p>  
+         <button class="button" aria-label="Choose a course">
+            Choose a course
+         </button>
+         
+         <p class="offer__sale">50%</p>
+         <p class="offer__time">24 Days 17:44:16</p>
+         </div>
+
+         <ul class="offer__list">
+            <li class="offer__marketer offer__item">Marketer</li>
+            <li class="offer__ilustrator offer__item">Ilustrator</li>
+            <li class="offer__animator offer__item">Animator</li>
+            <li class="offer__programmer offer__item">Programmer</li>
+            <li class="offer__designer offer__item">Designer</li>
+            <li class="offer__photographer offer__item">Photographer</li>
+         </ul>
+        </section>
+        <section class="learn container" aria-label="What you will learn">
+            <div class="learn__text">
+                <h2 class="learn__title">
+                 What you will learn   
+                </h2>
+                <p class="learn__description">Up-to-date knowledge from recognized market experts for beginners and practitioners</p>
+                <p class="learn__description">On the platform, you can gain knowledge on current topics and
+in-demand skills. All courses are aimed at practice: we monitor the relevance of the material and help with employment and internship</p>
+            </div>
+            <div class="learn__counters">
+              <div class="learn__counter-item">
+            <p class="learn__counter-number">56</p>
+            <p class="learn__counter-description">Courses</p>
+              </div>  
+              <div class="learn__counter-item">
+            <p class="learn__counter-number">108</p>
+            <p class="learn__counter-description">Curators</p>
+              </div>  
+              <div class="learn__counter-item">
+            <p class="learn__counter-number">3 723</p>
+            <p class="learn__counter-description">Graduates</p>
+              </div>  
+            </div>
+        </section>
+        <section class="discover container">
+            <h2 class="discover__title">Discover Lifelong Learning</h2>
+            <nav class="discover__nav" aria-label="Course categories navigation">
+            <ul class="discover__nav__list">
+                <li><a class="discover__link" href="#" aria-label="Show popular courses">Popular</a></li>
+                <li><a class="discover__link" href="#" aria-label="Show animation courses">Animation</a></li>
+                <li><a class="discover__link" href="#" aria-label="Show design courses">Design</a></li>
+                <li><a class="discover__link" href="#" aria-label="Show Illustration courses">Illustration</a></li>
+                <li><a class="discover__link" href="#" aria-label="Show programing courses">Programing</a></li>
+                <li><a class="discover__link" href="#" aria-label="Show photo&film courses">Photo & Film</a></li>
+                <li><a class="discover__link" href="#" aria-label="Show marketing courses">Marketing</a></li>
+            </ul>
+            <a class="discover__more" href="#" aria-label="See more courses">See more <img src="./img/see_more_arrow.svg.svg" alt="see more"></a>
+            </nav>
+
+            <div class="discover__cards">
+                <article class="discover__item">
+                    <img src="./img/card_img-1.jpg" alt="Sales Marketing course">
+                    <h3 class="discover__card-title">Sales Marketing</h3>
+                    <p class="discover__card-length">6 month</p>
+                </article>
+                <article class="discover__item">
+                    <img src="./img/card_img-2.jpg" alt="Data analytics course">
+                    <h3 class="discover__card-title">Data analytics</h3>
+                    <p class="discover__card-length">9 month</p>
+                </article>
+                <article class="discover__item">
+                    <img src="./img/card_img-3.jpg" alt="Design art course">
+                    <h3 class="discover__card-title">Design art</h3>
+                    <p class="discover__card-length">4 month</p>
+                </article>
+                <article class="discover__item">
+                    <img src="./img/card_img-4.jpg" alt="Animation course">
+                    <h3 class="discover__card-title">Animation</h3>
+                    <p class="discover__card-length">8 month</p>
+                </article>
+            </div>
+        </section>
+        <section class="find-program container" aria-label="Find a suitable program">
+            <div class="find-program__text">
+                <h2 class="find-program__title">Can't find a suitable program?</h2>
+                <p class="find-program__description">We will help you with the choice!</p>
+            </div>
+            <form action="https://fom.in.ua/echo" class="find-program__form">
+                <label for="name">Name</label>
+                <input type="text" name="name"   required aria-required="true" aria-label="Enter your name">
+                <label for="email">Email</label>
+                <input type="email" name="email"  required aria-required="true" aria-label="Enter your email">
+                <button class="find-program__button">Help me</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+    <div class="footer__content container">
+        <div class="footer__box">
+            <a class="logo__footer" href="img">
+                <img src="./img/logo_2.svg" alt="Logo">
+                UpDate
+            </a>
+
+            <div class="contacts">
+                <a class="contact" href="mailto:support@update.com">support@update.com</a>
+                <a class="contact" href="tel:+12136771024">+1 (213) 677 10 24</a>
+            </div>
+        </div>
+
+        <div class="footer__columns">
+            <div class="footer__column">
+                <h6 class="sitemap__title">Courses</h6>
+                <ul class="sitemap__list">
+                    <li><a href="#">Animation</a></li>
+                    <li><a href="#">Design</a></li>
+                    <li><a href="#">Illustration</a></li>
+                    <li><a href="#">Programming</a></li>
+                    <li><a href="#">Photo & Film</a></li>
+                    <li><a href="#">Marketing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__column">
+                <h6 class="sitemap__title">Teachers</h6>
+                <ul class="sitemap__list">
+                    <li><a href="#">All Teachers</a></li>
+                    <li><a href="#">Become a Teacher</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__column">
+                <h6 class="sitemap__title">Information</h6>
+                <ul class="sitemap__list">
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__column">
+                <h6 class="sitemap__title">En</h6>
+                <ul class="sitemap__list">
+                    <li><a href="#">English</a></li>
+                    <li><a href="#">French</a></li>
+                    <li><a href="#">Ukrainian</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <p>Policy privacy</p>
+        <p>Copyright 2022. All rights reserved</p>
+    </div>
+</footer>
+</body>
+</html>
